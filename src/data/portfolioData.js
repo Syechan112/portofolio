@@ -2,21 +2,25 @@ import hiplatyImg from "../assets/projects/hiplaty.webp";
 import nusacodeImg from "../assets/projects/nusacode.webp";
 import atheriaImg from "../assets/projects/atheria.webp";
 import superposImg from "../assets/projects/superpos.png";
+import gearflowImg from "../assets/projects/gear-flow.webp";
+import habitatImg from "../assets/projects/habit-property.webp";
+import smkImg from "../assets/projects/smks-babunnajah.webp";
+import aurelImg from "../assets/projects/aurel-coffe.webp";
 
 export const portfolioData = {
   personal: {
     name: "SYEHAN MOCHSIN ALTHUBAITI",
     role: {
-      en: "JUNIOR FULL-STACK DEVELOPER",
-      id: "JUNIOR FULL-STACK DEVELOPER",
+      en: "WEB DEVELOPER & PRODUCT BUILDER",
+      id: "WEB DEVELOPER & PRODUCT BUILDER",
     },
     tagline: {
-      en: "Building Modern Web Apps, Enhanced by AI Workflows.",
-      id: "Membangun Aplikasi Web Modern, Dioptimalkan Alur Kerja AI.",
+      en: "Turning Ideas Into Digital Products.",
+      id: "Mengubah Ide Menjadi Produk Digital.",
     },
     bio: {
-      en: "Crafting responsive web applications with clean code. Leveraging modern AI tools to speed up development and deliver functional projects.",
-      id: "Membangun aplikasi web responsif dengan kode yang bersih. Memanfaatkan perangkat AI modern untuk mempercepat pengembangan dan menghasilkan proyek yang fungsional.",
+      en: "I turn ideas and practical needs into functional web products. I combine solid development fundamentals, modern tools, and AI-assisted workflows to move from concept to working solutions.",
+      id: "Saya mengubah ide dan kebutuhan nyata menjadi produk web yang fungsional. Saya menggabungkan fondasi pengembangan software, teknologi modern, dan workflow berbantuan AI untuk membawa konsep menjadi solusi yang bisa digunakan.",
     },
     available: true,
     location: {
@@ -25,35 +29,19 @@ export const portfolioData = {
     },
     stats: [
       {
-        value: 6,
+        value: 9,
         suffix: "+",
         label: {
-          en: "Projects Completed",
-          id: "Proyek Selesai",
+          en: "Projects Showcased",
+          id: "Proyek Ditampilkan",
         },
       },
       {
-        value: 100,
-        suffix: "%",
+        value: 3,
+        suffix: "",
         label: {
-          en: "Hands-On Practice",
-          id: "Praktik Langsung",
-        },
-      },
-      {
-        value: 24,
-        suffix: "/7",
-        label: {
-          en: "AI-Powered Workflow",
-          id: "Alur Kerja Berbasis AI",
-        },
-      },
-      {
-        value: 100,
-        suffix: "%",
-        label: {
-          en: "Ready to Learn",
-          id: "Siap Berkembang",
+          en: "Core Development Layers",
+          id: "Fondasi Pengembangan",
         },
       },
     ],
@@ -67,12 +55,12 @@ export const portfolioData = {
 
   hero: {
     headingPrefix: {
-      en: "Building Modern Web Apps with",
-      id: "Membangun Aplikasi Web Modern dengan",
+      en: "Ideas are everywhere.",
+      id: "Ide ada di mana-mana.",
     },
     headingHighlight: {
-      en: "Full-Stack & AI Workflows.",
-      id: "Full-Stack & Alur Kerja AI.",
+      en: "I build what matters.",
+      id: "Saya mewujudkan yang berarti.",
     },
     viewProjects: {
       en: "View Projects",
@@ -127,24 +115,24 @@ export const portfolioData = {
 
   tickerItems: {
     en: [
-      "Frontend Web Development",
-      "Responsive Web Design",
+      "Digital Product Development",
+      "User-Focused Experiences",
       "Product Implementation",
-      "UI/UX Execution",
-      "Web Performance Optimization",
-      "Interactive Interfaces",
-      "Clean Code Practice",
-      "Hands-on Project Development",
+      "Interface & Experience Design",
+      "Web Performance & Reliability",
+      "Interactive Web Applications",
+      "Practical Engineering",
+      "AI-Assisted Development",
     ],
     id: [
-      "Pengembangan Web Frontend",
-      "Desain Web Responsif",
+      "Pengembangan Produk Digital",
+      "Pengalaman Berorientasi Pengguna",
       "Implementasi Produk",
-      "Eksekusi UI/UX",
-      "Optimasi Performa Web",
-      "Antarmuka Interaktif",
-      "Praktik Clean Code",
-      "Pengembangan Proyek Nyata",
+      "Desain Antarmuka & Pengalaman",
+      "Performa & Keandalan Web",
+      "Aplikasi Web Interaktif",
+      "Praktik Engineering",
+      "Pengembangan Berbantuan AI",
     ],
   },
 
@@ -154,12 +142,12 @@ export const portfolioData = {
       id: "02 — Layanan",
     },
     title: {
-      en: "What I do.",
-      id: "Layanan & Keahlian.",
+      en: "From Ideas to Working Products.",
+      id: "Dari Ide Menjadi Produk.",
     },
     subtitle: {
-      en: "Crafting digital products with a focus on usability, thoughtful interaction, and technical excellence.",
-      id: "Membangun produk digital dengan fokus pada kemudahan penggunaan, interaksi intuitif, dan kualitas teknis yang solid.",
+      en: "I build practical digital solutions around real needs — from clear business websites to web applications that support everyday operations.",
+      id: "Saya membangun solusi digital berdasarkan kebutuhan nyata — mulai dari website bisnis yang jelas hingga aplikasi web untuk mendukung aktivitas operasional.",
     },
     footerLabel: {
       en: "Selected capabilities",
@@ -177,8 +165,8 @@ export const portfolioData = {
           id: "Pengembangan Frontend",
         },
         description: {
-          en: "Building responsive and interactive interfaces with a focus on clean design, usability, and a smooth experience across different screen sizes.",
-          id: "Membangun antarmuka responsif dan interaktif dengan fokus pada desain bersih, kemudahan navigasi, dan performa mulus di berbagai perangkat.",
+          en: "Creating clear, responsive interfaces that help people understand a product and use it comfortably across devices.",
+          id: "Membangun antarmuka yang jelas dan responsif agar pengguna dapat memahami produk dan menggunakannya dengan nyaman di berbagai perangkat.",
         },
         icon: "Code2",
         tags: ["React", "Vue", "JavaScript", "Tailwind CSS"],
@@ -194,8 +182,8 @@ export const portfolioData = {
           id: "Pengembangan Backend",
         },
         description: {
-          en: "Developing reliable web application logic, APIs, authentication, and data management using structured backend technologies.",
-          id: "Mengembangkan logika aplikasi web yang andal, REST API, autentikasi, serta manajemen data dengan arsitektur backend terstruktur.",
+          en: "Connecting application features through backend logic, APIs, authentication, and dependable data handling.",
+          id: "Menghubungkan fitur aplikasi melalui logika backend, API, autentikasi, dan pengelolaan data yang terstruktur.",
         },
         icon: "Server",
         tags: ["PHP", "Laravel", "Blade", "REST API"],
@@ -211,8 +199,8 @@ export const portfolioData = {
           id: "Manajemen Basis Data",
         },
         description: {
-          en: "Designing and managing structured databases to support web applications, data relationships, and efficient information management.",
-          id: "Merancang dan mengelola basis data relasional untuk mendukung aplikasi web, relasi data yang tepat, dan efisiensi pengolahan informasi.",
+          en: "Structuring application data so information, relationships, and everyday workflows stay organized and maintainable.",
+          id: "Menyusun basis data agar informasi, relasi, dan alur kerja aplikasi tetap terorganisasi serta mudah dikelola.",
         },
         icon: "Database",
         tags: ["MySQL", "SQLite", "PostgreSQL", "Database Design", "CRUD"],
@@ -228,11 +216,11 @@ export const portfolioData = {
           id: "Pengembangan Full-Stack",
         },
         description: {
-          en: "Connecting frontend interfaces, backend logic, and databases into complete web applications designed around real-world requirements.",
-          id: "Mengintegrasikan antarmuka frontend, logika backend, dan basis data menjadi aplikasi web utuh yang siap digunakan sesuai kebutuhan nyata.",
+          en: "Bringing interfaces, backend services, and databases together into usable applications shaped around real-world requirements.",
+          id: "Menggabungkan antarmuka, layanan backend, dan basis data menjadi aplikasi yang dirancang berdasarkan kebutuhan nyata.",
         },
         icon: "Layers3",
-        tags: ["React", "Laravel", "MySQL"],
+        tags: ["React", "Laravel", "MySQL", "Next Js"],
         stats: {
           en: "End-to-End Development",
           id: "Pengembangan End-to-End",
@@ -284,12 +272,12 @@ export const portfolioData = {
       id: "03 — Keunggulan",
     },
     title: {
-      en: "Why Work With Me?",
-      id: "Mengapa Bekerja Bersama Saya?",
+      en: "Why Build With Me?",
+      id: "Mengapa Membangun Bersama Saya?",
     },
     subtitle: {
-      en: "A few things that define how I approach work, solve problems, and build digital products.",
-      id: "Beberapa hal yang mendasari cara saya bekerja, memecahkan masalah, dan membangun produk digital.",
+      en: "A practical approach to understanding needs, choosing the right tools, and turning ideas into working products.",
+      id: "Pendekatan praktis untuk memahami kebutuhan, memilih tools yang tepat, dan mengubah ide menjadi produk yang berfungsi.",
     },
     nextBadge: {
       en: "04 — What's next",
@@ -306,45 +294,45 @@ export const portfolioData = {
     points: [
       {
         title: {
-          en: "Design & Code",
-          id: "Desain & Kode",
+          en: "Understand & Build",
+          id: "Pahami & Bangun",
         },
         description: {
-          en: "I can work across both the visual and technical side of a project, helping turn ideas and designs into functional interfaces.",
-          id: "Mampu bekerja pada sisi visual maupun teknis, mengubah ide dan desain menjadi antarmuka fungsional yang siap pakai.",
+          en: "I connect product goals with design and implementation, turning ideas into interfaces people can actually use.",
+          id: "Menghubungkan tujuan produk dengan desain dan implementasi, lalu mengubah ide menjadi antarmuka yang benar-benar bisa digunakan.",
         },
         icon: "Code2",
       },
       {
         title: {
-          en: "Clean & Responsive",
-          id: "Bersih & Responsif",
+          en: "Designed for People",
+          id: "Dirancang untuk Pengguna",
         },
         description: {
-          en: "I build interfaces that stay clean and usable across different screen sizes, with attention to layout, spacing, and interaction.",
-          id: "Membangun tampilan yang rapi dan nyaman digunakan di semua ukuran layar, dengan perhatian detail pada tata letak, jarak, dan interaksi.",
+          en: "I focus on clear structure, responsive layouts, and intuitive interactions so the experience feels natural across devices.",
+          id: "Berfokus pada struktur yang jelas, layout responsif, dan interaksi intuitif agar pengalaman penggunaan terasa nyaman di berbagai perangkat.",
         },
         icon: "Monitor",
       },
       {
         title: {
-          en: "Practical Solutions",
-          id: "Solusi Praktis",
+          en: "Practical Problem Solving",
+          id: "Pemecahan Masalah Praktis",
         },
         description: {
-          en: "I focus on solving the actual needs of a project rather than adding unnecessary complexity to the implementation.",
-          id: "Berfokus pada penyelesaian kebutuhan inti proyek tanpa menambahkan kompleksitas yang tidak diperlukan.",
+          en: "I start with the problem, then choose an approach that fits the scope instead of adding complexity for its own sake.",
+          id: "Memulai dari masalah yang perlu diselesaikan, lalu memilih pendekatan yang sesuai kebutuhan tanpa menambah kompleksitas yang tidak perlu.",
         },
         icon: "Lightbulb",
       },
       {
         title: {
-          en: "Always Improving",
-          id: "Terus Berkembang",
+          en: "Building with AI",
+          id: "Berkembang Bersama AI",
         },
         description: {
-          en: "I'm continuously learning new tools and improving my approach through real projects, experimentation, and hands-on development.",
-          id: "Selalu antusias mempelajari teknologi baru dan mengasah kemampuan melalui proyek nyata serta praktik langsung.",
+          en: "I use AI as a collaborative tool for exploring ideas, debugging, and accelerating routine work — while reviewing the output and owning the technical decisions.",
+          id: "Saya memanfaatkan AI untuk mengeksplorasi ide, membantu debugging, dan mempercepat pekerjaan rutin — sambil tetap mengevaluasi hasil dan bertanggung jawab atas keputusan teknis.",
         },
         icon: "TrendingUp",
       },
@@ -357,8 +345,8 @@ export const portfolioData = {
       id: "04 — Portofolio",
     },
     title: {
-      en: "Selected work.",
-      id: "Karya Pilihan.",
+      en: "Products in Practice.",
+      id: "Produk yang Dibangun.",
     },
     categories: [
       { id: "All", label: { en: "All", id: "Semua" } },
@@ -376,14 +364,21 @@ export const portfolioData = {
         title: "Super POS",
         category: "Web",
         tagline: {
-          en: "Modern, high-performance Point of Sale (POS) and Inventory Management system with multi-role auth, real-time stock tracking, and sales analytics.",
-          id: "Aplikasi Web Point of Sale (POS / Kasir) dan Manajemen Inventaris Modern dengan autentikasi multi-role, pelacakan stok real-time, dan analitik penjualan.",
+          en: "A demo-ready POS and inventory application designed to make sales and stock workflows easier to manage.",
+          id: "Aplikasi demo POS dan inventaris yang dirancang untuk membantu pengelolaan transaksi penjualan dan stok.",
         },
         description: {
-          en: "A modern, responsive, high-performance, and production-ready Web Point of Sale (POS / Cashier) & Inventory Management application. Specially designed for retail stores, cafes, minimarts, or SMEs with multi-role authentication, real-time stock tracking, barcode scanner simulation, cashier thermal receipt printing, and interactive sales analytics with PDF & Excel export.\n\n🚀 Ready for Demo (Zero-Backend Setup): Built with a LocalStorage persistence abstraction layer featuring auto-seeded initial datasets (product catalog, transaction history, and multi-role accounts). You can test and explore the live demo instantly with zero external database configuration.",
-          id: "Aplikasi Web Point of Sale (POS / Kasir) dan Manajemen Inventaris Modern yang responsif, berkecepatan tinggi, dan production-ready. Dirancang khusus untuk kebutuhan toko retail, cafe, minimarket, atau UMKM dengan dukungan multi-role authentication, pelacakan stok real-time, simulasi scanner barcode, pencetakan struk thermal kasir, serta analitik penjualan interaktif dengan ekspor PDF dan Excel.\n\n🚀 Siap Demo (Zero-Backend Setup): Aplikasi ini menggunakan mesin persistensi LocalStorage abstraction layer dengan auto-seed initial dataset (katalog produk, riwayat transaksi, & akun multi-role). Anda dapat langsung menjalankan demo dalam hitungan detik tanpa perlu mengonfigurasi database eksternal.",
+          en: "A responsive web-based Point of Sale (POS) and inventory management demo for retail stores, cafes, and small businesses. It includes multi-role access, stock tracking, barcode-scanner simulation, receipt printing, and sales analytics with PDF and Excel export.\n\nThe demo uses LocalStorage with sample products, transactions, and accounts, so the main workflows can be explored without configuring an external database.",
+          id: "Demo aplikasi Point of Sale (POS) dan manajemen inventaris berbasis web yang responsif untuk toko retail, kafe, dan bisnis kecil. Fitur yang tersedia mencakup akses multi-role, pelacakan stok, simulasi pemindai barcode, pencetakan struk, serta analitik penjualan dengan ekspor PDF dan Excel.\n\nDemo menggunakan LocalStorage dengan data contoh produk, transaksi, dan akun sehingga alur utama dapat dicoba tanpa konfigurasi database eksternal.",
         },
-        tags: ["React", "Tailwind CSS", "Vite", "LocalStorage", "POS & Kasir", "Analytics"],
+        tags: [
+          "React",
+          "Tailwind CSS",
+          "Vite",
+          "LocalStorage",
+          "POS & Kasir",
+          "Analytics",
+        ],
         live: "https://demo-pos-swart.vercel.app/",
         github: "https://github.com/Syechan112/demo-pos-v1",
         image: superposImg,
@@ -394,8 +389,8 @@ export const portfolioData = {
         title: "HiPlaty",
         category: "Web",
         tagline: {
-          en: "Interactive Learning Management System combining React, role-based experiences, and a hybrid Google Sheets architecture.",
-          id: "Learning Management System interaktif yang menggabungkan React, pengalaman berbasis peran, dan arsitektur hybrid Google Sheets.",
+          en: "A role-based learning platform designed to bring learning activities and course management into one place.",
+          id: "Platform pembelajaran berbasis peran untuk menyatukan aktivitas belajar dan pengelolaan kelas dalam satu tempat.",
         },
         tags: ["React 19", "Tailwind CSS", "Vite", "PostgreSQL"],
         live: "https://hi-platy.vercel.app",
@@ -408,8 +403,8 @@ export const portfolioData = {
         title: "Nusa Code",
         category: "Web",
         tagline: {
-          en: "Digital service platform built for local businesses, focused on clear service information and easy consultation access.",
-          id: "Platform layanan digital untuk bisnis lokal, berfokus pada informasi layanan yang jelas dan kemudahan akses konsultasi.",
+          en: "A digital service platform that helps local businesses understand available services and start a consultation.",
+          id: "Platform layanan digital yang membantu bisnis lokal memahami layanan dan memulai konsultasi dengan mudah.",
         },
         tags: ["Vue.js", "Tailwind CSS"],
         live: "https://nusa-code.vercel.app",
@@ -422,8 +417,8 @@ export const portfolioData = {
         title: "Aetheria",
         category: "Web",
         tagline: {
-          en: "Modern company profile and sustainable commercial facility care platform with clean architecture and responsive design.",
-          id: "Company profile modern dan platform perawatan fasilitas komersial berkelanjutan dengan arsitektur bersih dan desain responsif.",
+          en: "A company website presenting commercial facility care services through a clear structure and responsive experience.",
+          id: "Website perusahaan untuk memperkenalkan layanan perawatan fasilitas komersial melalui struktur informasi yang jelas dan tampilan responsif.",
         },
         tags: ["Vue.js", "Tailwind CSS", "Vite"],
         live: "https://aetheria-profile.vercel.app/",
@@ -436,8 +431,8 @@ export const portfolioData = {
         title: "E-Procurement API",
         category: "Backend",
         tagline: {
-          en: "Laravel REST API for vendor management, product catalogs, authentication, and relational data.",
-          id: "REST API Laravel untuk manajemen vendor, katalog produk, autentikasi, dan relasi basis data.",
+          en: "A backend API project for managing vendors, product catalogs, authentication, and related data.",
+          id: "Proyek backend API untuk mengelola vendor, katalog produk, autentikasi, dan relasi data.",
         },
         tags: ["Laravel", "PHP", "MySQL", "Sanctum"],
         github: "https://github.com/Syechan112/vendor-procurement-system",
@@ -448,8 +443,8 @@ export const portfolioData = {
         title: "Sistem Absensi Sekolah",
         category: "Web",
         tagline: {
-          en: "Web application for student attendance, reporting, and role-based school management.",
-          id: "Aplikasi web presensi siswa, pelaporan otomatis, dan manajemen sekolah berbasis peran.",
+          en: "A school attendance application with reporting and role-based management workflows.",
+          id: "Aplikasi presensi siswa dengan alur pelaporan dan pengelolaan sekolah berbasis peran.",
         },
         tags: ["Laravel", "PHP", "Blade", "Alpine.js", "Tailwind CSS"],
         github: "https://github.com/Syechan112/Absensi-Sekolah",
@@ -460,7 +455,7 @@ export const portfolioData = {
         title: "Aroma Kopi",
         category: "Frontend",
         tagline: {
-          en: "Responsive coffee shop website with an interactive menu and simple browsing experience.",
+          en: "A responsive coffee shop website with an interactive menu and a straightforward browsing experience.",
           id: "Website coffee shop responsif dengan menu interaktif dan navigasi yang intuitif.",
         },
         tags: ["HTML", "JavaScript", "CSS", "Tailwind CSS"],
@@ -491,47 +486,83 @@ export const portfolioData = {
         github: "https://github.com/Syechan112/todo-list",
         featured: false,
       },
+      {
+        id: 10,
+        title: "Cliper Tools",
+        category: "Web",
+        tagline: {
+          en: "Local AI Video Clipper to turn long YouTube videos into short vertical clips for TikTok/Reels.",
+          id: "Alat pemotong video AI lokal untuk mengubah video YouTube panjang menjadi klip vertikal pendek untuk TikTok/Reels.",
+        },
+        description: {
+          en: "A comprehensive tool for video editors. Pipeline: YouTube URL -> download (yt-dlp) -> transcript (Whisper local) -> AI analysis (Gemini / Ollama) -> clip selection -> FFmpeg render -> burn subtitles. Built for local efficiency.",
+          id: "Alat komprehensif untuk editor video. Alur: URL YouTube -> unduh (yt-dlp) -> transkrip (Whisper lokal) -> analisis AI (Gemini / Ollama) -> pemilihan klip -> render FFmpeg -> burn subtitle. Dibangun untuk efisiensi lokal.",
+        },
+        tags: ["FastAPI", "React", "Whisper", "FFmpeg", "Gemini AI"],
+        github: "https://github.com/Syechan112/cliper-tools",
+        image: null, // fallback: GitHub opengraph (Portfolio.jsx auto-generate dari repo)
+        featured: true,
+      },
+      {
+        id: 11,
+        title: "Gearflow",
+        category: "Web",
+        tagline: {
+          en: "Rental website for heavy equipment and tools with a clean catalog and booking flow.",
+          id: "Website penyewaan alat berat dan peralatan dengan katalog bersih dan alur pemesanan.",
+        },
+        tags: ["React", "Vite", "Tailwind CSS"],
+        live: "https://gearflow-rental-website.vercel.app/catalog",
+        github: "https://github.com/Syechan112/gearflow-rental-website",
+        image: gearflowImg,
+        featured: true,
+      },
+      {
+        id: 12,
+        title: "Habitat Property",
+        category: "Web",
+        tagline: {
+          en: "Modern real estate platform with advanced filtering and property management interface.",
+          id: "Platform properti modern dengan filter canggih dan antarmuka manajemen properti.",
+        },
+        tags: ["React", "TypeScript", "Vite", "Tailwind CSS"],
+        live: "https://habitat-property-eosin.vercel.app/",
+        github: "https://github.com/Syechan112/habitat-property",
+        image: habitatImg,
+        featured: true,
+      },
+      {
+        id: 13,
+        title: "SMK Babunnajah",
+        category: "Web",
+        tagline: {
+          en: "Official school website prototype with GSAP animations and editorial design.",
+          id: "Prototipe website resmi sekolah dengan animasi GSAP dan desain editorial.",
+        },
+        tags: ["React 19", "Vite", "Tailwind CSS", "GSAP"],
+        live: "https://smk-babunnajah-website.vercel.app/",
+        github: "https://github.com/Syechan112/smk-babunnajah-website",
+        image: smkImg,
+        featured: true,
+      },
+      {
+        id: 14,
+        title: "Aurel Coffe",
+        category: "Web",
+        tagline: {
+          en: "Artisanal roastery website with interactive flavor discovery and sensory profile visualization.",
+          id: "Website roastery kopi dengan penemuan rasa interaktif dan visualisasi profil sensorik.",
+        },
+        tags: ["React", "TypeScript", "Vite", "Tailwind CSS"],
+        live: "https://aurel-coffe.vercel.app/",
+        github: "https://github.com/Syechan112/aurel-coffe",
+        image: aurelImg,
+        featured: true,
+      },
     ],
   },
 
-  testimonials: [
-    {
-      id: 1,
-      name: "Marcus Vance",
-      role: "VP of Product, CloudCore",
-      content: {
-        en: "Alex delivered our dashboard redesign 2 weeks ahead of schedule. The attention to micro-interactions and design consistency increased our enterprise product adoption by 60%.",
-        id: "Alex menyelesaikan perombakan dashboard kami 2 minggu lebih cepat dari jadwal. Perhatian terhadap detail dan konsistensi desain meningkatkan adopsi produk enterprise kami sebesar 60%.",
-      },
-      avatar:
-        "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80",
-      rating: 5,
-    },
-    {
-      id: 2,
-      name: "Sarah Lindqvist",
-      role: "Founder, Bloom Health",
-      content: {
-        en: "Working with someone who understands both design psychology and frontend performance is rare. Alex elevated our mobile app into an award-winning experience.",
-        id: "Bekerja dengan seseorang yang memahami psikologi desain dan performa frontend adalah hal yang langka. Alex meningkatkan aplikasi kami menjadi pengalaman yang luar biasa.",
-      },
-      avatar:
-        "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&q=80",
-      rating: 5,
-    },
-    {
-      id: 3,
-      name: "David Chen",
-      role: "Engineering Director, Vertex AI",
-      content: {
-        en: "The clean architecture and Framer Motion interactions produced were exceptional. Our engineering team integrated the components with zero refactoring needed.",
-        id: "Arsitektur bersih dan interaksi animasi yang dibuat sangat luar biasa. Tim engineering kami mengintegrasikan komponen tanpa perlu refactoring.",
-      },
-      avatar:
-        "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80",
-      rating: 5,
-    },
-  ],
+  testimonials: [],
 
   about: {
     badge: {
@@ -541,12 +572,12 @@ export const portfolioData = {
     subBadge: "Profile / 2026",
     number: "01",
     headline: {
-      en: "Building Functional Products with Hands-On Experience and Modern AI Tools.",
-      id: "Membangun Produk Fungsional dengan Praktik Nyata dan Perangkat AI Modern.",
+      en: "Building Useful Products Through Human Thinking and AI Collaboration.",
+      id: "Membangun Produk Bermanfaat melalui Pemikiran Manusia dan Kolaborasi AI.",
     },
     summary: {
-      en: "I am a Junior Full-Stack Developer with a passion for building clean, functional web applications. While early in my career, I focus heavily on hands-on practice by developing real projects from scratch.\n\nI embrace modern developer tools, actively integrating AI into my workflow to accelerate problem-solving, streamline debugging, and write more efficient code. I am eager to contribute, open to feedback, and dedicated to continuously improving my software development skills.",
-      id: "Saya adalah seorang Junior Full-Stack Developer dengan dedikasi tinggi dalam membangun aplikasi web yang bersih dan fungsional. Saya memprioritaskan praktik langsung dengan mengembangkan proyek nyata dari nol.\n\nSaya mengintegrasikan perangkat AI modern ke dalam alur kerja untuk mempercepat pemecahan masalah, mempermudah proses debugging, dan menulis kode yang efisien. Saya selalu siap berkolaborasi, terbuka terhadap masukan, dan berkomitmen untuk terus meningkatkan keahlian software engineering saya.",
+      en: "I build web products by starting with a simple question: what needs to work better? From business websites to management applications, I focus on turning ideas and practical needs into clear, functional experiences.\n\nSoftware development is changing. I do not believe every solution needs to be built from zero. I use established frameworks, existing tools, and AI as a collaborator to explore approaches, accelerate development, and work through technical challenges. I still take responsibility for understanding the implementation, reviewing the output, and making the decisions that shape the product.",
+      id: "Saya membangun produk web dengan memulai dari satu pertanyaan sederhana: apa yang perlu dibuat menjadi lebih baik? Mulai dari website bisnis hingga aplikasi manajemen, saya berfokus mengubah ide dan kebutuhan praktis menjadi pengalaman digital yang jelas dan fungsional.\n\nDunia pengembangan software terus berubah. Menurut saya, tidak semua solusi harus dibangun dari nol. Saya memanfaatkan framework, tools yang sudah tersedia, dan AI sebagai partner untuk mengeksplorasi pendekatan, mempercepat pengembangan, serta menghadapi tantangan teknis. Saya tetap bertanggung jawab untuk memahami implementasi, mengevaluasi hasil, dan mengambil keputusan yang membentuk produk.",
     },
     technicalStackHeader: {
       en: "Technical Stack",
@@ -565,7 +596,14 @@ export const portfolioData = {
           en: "Frameworks & Libraries",
           id: "Framework & Library",
         },
-        items: ["Laravel", "Vue Js", "React Js", "Tailwind CSS", "Alpine Js"],
+        items: [
+          "Laravel",
+          "Vue Js",
+          "React Js",
+          "Tailwind CSS",
+          "Alpine Js",
+          "Next Js",
+        ],
       },
       {
         label: {
@@ -674,8 +712,8 @@ export const portfolioData = {
       },
       {
         title: {
-          en: "Responsive Web Design Certification",
-          id: "Sertifikasi Desain Web Responsif",
+          en: "User-Focused Experiences Certification",
+          id: "Sertifikasi Pengalaman Berorientasi Pengguna",
         },
         issuer: "freeCodeCamp",
         year: "2025",
@@ -693,8 +731,8 @@ export const portfolioData = {
       id: "Punya rencana\nproyek?",
     },
     subtext: {
-      en: "Open to projects, collaborations, and useful builds.",
-      id: "Terbuka untuk pengerjaan proyek, kolaborasi, dan pengembangan aplikasi bermanfaat.",
+      en: "Open to projects and collaborations focused on building useful digital solutions.",
+      id: "Terbuka untuk proyek dan kolaborasi dalam membangun solusi digital yang bermanfaat.",
     },
     emailLabel: "Email",
     whatsappLabel: "WhatsApp",
@@ -750,16 +788,16 @@ export const portfolioData = {
 
   seo: {
     en: {
-      title: "Syehan Mochsin Althubaiti — Junior Full-Stack Developer",
+      title: "Syehan Mochsin Althubaiti — Web Developer & Product Builder",
       description:
-        "Portfolio of Syehan Mochsin Althubaiti, Junior Full-Stack Developer passionate about building modern web applications with clean code and AI workflows.",
+        "Portfolio of Syehan Mochsin Althubaiti — a web developer and digital product builder turning ideas into functional web solutions with modern technology and AI-assisted workflows.",
       ogDescription:
-        "Crafting responsive web applications with clean code and modern AI workflows. Explore my latest projects, technical stack, and experience.",
+        "Turning ideas into functional digital products through modern web development and AI collaboration. Explore selected projects, technical foundations, and experience.",
     },
     id: {
-      title: "Syehan Mochsin Althubaiti — Junior Full-Stack Developer",
+      title: "Syehan Mochsin Althubaiti — Web Developer & Product Builder",
       description:
-        "Portofolio Syehan Mochsin Althubaiti, Junior Full-Stack Developer yang berfokus membangun aplikasi web modern dengan kode bersih dan alur kerja AI.",
+        "Portofolio Syehan Mochsin Althubaiti — Web Developer & Product Builder yang mengubah ide menjadi produk digital fungsional dengan teknologi modern dan workflow berbantuan AI.",
       ogDescription:
         "Membangun aplikasi web responsif dengan kode bersih dan alur kerja AI modern. Jelajahi proyek terbaru, keahlian teknis, dan pengalaman saya.",
     },
